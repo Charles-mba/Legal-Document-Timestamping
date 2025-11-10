@@ -1,0 +1,11 @@
+[project]
+name = "timestamping"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.legal-doc]
+path = "contracts/legal-doc.clar"
+depends_on = []
